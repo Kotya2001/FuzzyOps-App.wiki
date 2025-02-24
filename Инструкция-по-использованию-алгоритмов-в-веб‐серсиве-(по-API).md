@@ -12,6 +12,7 @@
   "email": "john.doe@example.com",
   "age": 30
 }
+```
 
 
 ### 2.(новый вариант)
