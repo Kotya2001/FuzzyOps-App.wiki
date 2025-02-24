@@ -7,7 +7,7 @@
   "name": "John Doe",
   "email": "john.doe@example.com",
   "age": 30
-}
+}```
 
 
 # Операции между нечеткими числами
@@ -19,4 +19,4 @@
   "name": "John Doe",
   "email": "john.doe@example.com",
   "age": 30
-}
+}```
