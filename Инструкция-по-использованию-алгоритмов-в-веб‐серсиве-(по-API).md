@@ -11,7 +11,7 @@
   "name": "John Doe",
   "email": "john.doe@example.com",
   "age": 30
-}
+}```
 
 ### 2. Пример JSON для создания пользователя
 
@@ -22,4 +22,4 @@
   "name": "John Doe",
   "email": "john.doe@example.com",
   "age": 30
-}
+}```
