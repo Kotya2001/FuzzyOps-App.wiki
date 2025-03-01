@@ -91,7 +91,7 @@
  "value": "2", 
  "file_hash": "39966a6fe5a17aa0fda234537354f2224e254e3ccd150946e06932ca26204bc3", 
  "operation": "+",
- "use_gpu": False}
+ "use_gpu": false}
 ```
 где: 
 * value - строковое четкое значение, с которым выполняем операцию;
