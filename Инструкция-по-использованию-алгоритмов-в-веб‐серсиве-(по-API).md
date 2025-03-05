@@ -499,7 +499,7 @@
 {
  "data": "assignments": [{"task":"C","worker":"X"},{"task":"A","worker":"Y"},{"task":"B","worker":"Z"}], "cost": [8, 1, 2]},
  "message": "ok", 
- "status': 200
+ "status": 200
 }
 ```
 
